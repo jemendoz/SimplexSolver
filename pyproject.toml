@@ -1,0 +1,7 @@
+[project]
+name = "SimplexSolver"
+version = "1.0.0"
+description = "Simple Simplex program for lineal programming problems"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
